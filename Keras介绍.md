@@ -146,7 +146,7 @@ model.compile(loss='categorical_crossentropy', optimizer=sgd, class_mode='catego
    verbose：屏显模式 0：不输出  1：输出进度  2：输出每次的训练结果
 '''
 (X_train, y_train), (X_test, y_test) = mnist.load_data() # 使用Keras自带的mnist工具读取数据（第一次需要联网）
-# 由于mist的输入数据维度是(num, 28, 28)，这里需要把后面的维度直接拼起来变成784维  
+  由于mist的输入数据维度是(num, 28, 28)，这里需要把后面的维度直接拼起来变成784维  
 X_train = X_train.reshape(X_train.shape[0], X_train.shape[1] * X_train.shape[2]) 
 X_test = X_test.reshape(X_test.shape[0], X_test.shape[1] * X_test.shape[2])  
 Y_train = (numpy.arange(10) == y_train[:, None]).astype(int) 
